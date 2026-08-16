@@ -1,0 +1,7 @@
+echo "# Jaiden" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/w8v4k6r7j2-source/Jaiden.git
+git push -u origin main
